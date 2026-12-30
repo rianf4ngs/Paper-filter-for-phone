@@ -86,3 +86,4 @@ gh release create v1.0.0 dist/app-debug.apk --title "Paper Filter 1.0.0" --notes
 | Compose BOM | 2024.09.03 |
 | compileSdk / targetSdk | 34 |
 | minSdk | 24 (Android 7.0) |
+# CI build test trigger
