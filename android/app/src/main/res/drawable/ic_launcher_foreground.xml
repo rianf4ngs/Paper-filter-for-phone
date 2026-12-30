@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Paper sheet -->
+    <path
+        android:fillColor="#FFF6E7C8"
+        android:pathData="M38,28 L70,28 A6,6 0 0 1 76,34 L76,74 A6,6 0 0 1 70,80 L38,80 A6,6 0 0 1 32,74 L32,34 A6,6 0 0 1 38,28 Z" />
+    <!-- Text lines -->
+    <path
+        android:fillColor="#FF8A5A2B"
+        android:pathData="M40,40 L68,40 L68,44.5 L40,44.5 Z" />
+    <path
+        android:fillColor="#FFB48A63"
+        android:pathData="M40,50 L68,50 L68,54.5 L40,54.5 Z" />
+    <path
+        android:fillColor="#FFC9A87E"
+        android:pathData="M40,60 L62,60 L62,64.5 L40,64.5 Z" />
+    <!-- Warm sun accent -->
+    <path
+        android:fillColor="#FFFFB254"
+        android:pathData="M64,66 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+</vector>

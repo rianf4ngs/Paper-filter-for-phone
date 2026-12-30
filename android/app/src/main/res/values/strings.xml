@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Paper Filter</string>
+
+    <string name="notif_channel">Paper filter status</string>
+    <string name="notif_channel_desc">Shows whether the paper filter is active.</string>
+    <string name="notif_on">Paper filter is on — tap for settings</string>
+    <string name="notif_off">Paper filter is off</string>
+    <string name="action_turn_off">Turn off</string>
+
+    <string name="tile_label">Paper Filter</string>
+
+    <string name="permission_overlay_title">Overlay permission needed</string>
+    <string name="permission_overlay_body">To draw the paper filter over other apps, allow \"Display over other apps\" for Paper Filter.</string>
+    <string name="permission_overlay_action">Grant overlay permission</string>
+
+    <string name="permission_notif_title">Notifications needed</string>
+    <string name="permission_notif_body">Paper Filter keeps a small notification while it runs so Android does not stop the filter.</string>
+    <string name="permission_notif_action">Allow notifications</string>
+</resources>
