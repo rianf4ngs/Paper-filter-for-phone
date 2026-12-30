@@ -2,6 +2,8 @@ package com.paperfilter.app
 
 import android.Manifest
 import android.app.TimePickerDialog
+import android.graphics.BitmapShader
+import android.graphics.Shader
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -53,8 +55,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.asComposePaint
+import androidx.compose.ui.graphics.ShaderBrush
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -522,16 +525,17 @@ private fun PaperPreview(settings: PaperSettings, modifier: Modifier = Modifier)
 @Composable
 private fun GrainLayer(grain: Float, modifier: Modifier = Modifier) {
     val bitmap = remember { PaperNoise.makeFine() }
-    val paint = remember(bitmap) {
-        android.graphics.Paint().apply {
-            shader = android.graphics.BitmapShader(
-                bitmap,
-                android.graphics.Shader.TileMode.REPEAT,
-                android.graphics.Shader.TileMode.REPEAT
-            )
-        }.asComposePaint()
+    val brush = remember(bitmap) {
+        object : ShaderBrush() {
+            override fun createShader(size: Size): Shader =
+                BitmapShader(
+                    bitmap,
+                    Shader.TileMode.REPEAT,
+                    Shader.TileMode.REPEAT
+                )
+        }
     }
     Canvas(modifier = modifier) {
-        drawRect(paint = paint, alpha = grain * 0.40f)
+        drawRect(brush = brush, alpha = (grain * 0.40f).coerceIn(0f, 1f))
     }
 }
