@@ -11,7 +11,7 @@
     <string name="tile_label">Paper Filter</string>
 
     <string name="permission_overlay_title">Overlay permission needed</string>
-    <string name="permission_overlay_body">To draw the paper filter over other apps, allow \"Display over other apps\" for Paper Filter.</string>
+    <string name="permission_overlay_body">To draw the paper filter over other apps, allow &quot;Display over other apps&quot; for Paper Filter.</string>
     <string name="permission_overlay_action">Grant overlay permission</string>
 
     <string name="permission_notif_title">Notifications needed</string>
